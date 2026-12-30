@@ -3,6 +3,7 @@
 # Created on: December 30th 2026
 # This program calculates the volume of a rectangular prism using functions.
 
+
 def calc_volume(length: float, width: float, height: float) -> float:
     # Process: Calculate and return the volume
     volume = length * width * height
